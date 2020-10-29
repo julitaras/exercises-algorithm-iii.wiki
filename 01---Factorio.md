@@ -14,7 +14,7 @@ Se entrega los escenarios 2 y 3 terminados, con sus respectivos test.
 
 **`ExtractorDeHierro`**
 
-> Ambos tienen como objetivo depositar las menas extraídas (1 x vez) a un destino especifico.
+> Ambos tienen como objetivo depositar las menas extraídas (1 por vez) a un destino especifico.
 
 **`Contenedor`**
 
