@@ -1,9 +1,9 @@
 # Resolución de ejercicio de código repetido
 
-Se quitó código repetido del modelo de CustomerBook y de los tests pertenecientes a la clase CustomerBookTest.
+Se quitó código repetido del modelo de `CustomerBook` y de los tests pertenecientes a la clase `CustomerBookTest`.
 
-**Tests**
-- Con respecto al test01 y test02, encontramos la siguiente estructura repetida:
+### Tests
+- Con respecto al **test01** y **test02**, encontramos la siguiente estructura repetida:
 ```smalltalk
 millisecondsBeforeRunning := Time millisecondClockValue * millisecond.
 	customerBook customerAction: customerName.
@@ -14,9 +14,9 @@ millisecondsBeforeRunning := Time millisecondClockValue * millisecond.
 y decidimos crear un método que pudieran utilizar ambos tests de manera conjunta.
 
 
-- En cuanto al test03 y test04, encontramos que ambos realizaban la misma operacion (`on: do:`), pero con demasiados parámetros distintos (la acción de remover o agregar a un cliente, el nombre del cliente a ser agregado o removido, la excepción a evaluar, y lo que se espera que ocurra de acuerdo a dicha excepción). Por lo tanto, cuando intentamos juntar todo en un metodo compacto, nos pareció que quedaba menos entendible que antes y decidimos dejarlo en su estado original.
+- En cuanto al **test03** y **test04**, encontramos que ambos realizaban la misma operacion (`on: do:`), pero con demasiados parámetros distintos (la acción de remover o agregar a un cliente, el nombre del cliente a ser agregado o removido, la excepción a evaluar, y lo que se espera que ocurra de acuerdo a dicha excepción). Por lo tanto, cuando intentamos juntar todo en un metodo compacto, nos pareció que quedaba menos entendible que antes y decidimos dejarlo en su estado original.
 
-- Con respecto al test05 y test06, encontramos la siguiente estructura repetida:
+- Con respecto al **test05** y **test06**, encontramos la siguiente estructura repetida:
 ```smalltalk
     self assert:  numberOfActiveCustomersExpected equals: customerBook numberOfActiveCustomers.
     self assert:  numberOfSuspendedCustomersExpected  equals: customerBook numberOfSuspendedCustomers.
@@ -25,7 +25,7 @@ y decidimos crear un método que pudieran utilizar ambos tests de manera conjunt
 ```
 y decidimos crear un método que pudieran utilizar ambos tests de manera conjunta.
 
-- En el test07 y test08 nuevamente pudimos identificar una estructura en común:
+- En el **test07** y **test08** nuevamente pudimos identificar una estructura en común:
 ```smalltalk
 [ customerBook suspendCustomerNamed: suspendedCustomerName.
     self fail ]
@@ -37,7 +37,7 @@ y decidimos crear un método que pudieran utilizar ambos tests de manera conjunt
 y decidimos crear un método que pudieran utilizar ambos tests de manera conjunta.
 
 
-**Modelo de CustomerBook:**
+### Modelo de CustomerBook:
 
 - Modificamos el método `addCustomerNamed:` utilizando el método `includesCustomerNamed:` que ya estaba implementado.
 
