@@ -1,1 +1,5 @@
-Welcome to the exercises-algorithm-iii wiki!
+# Indice de ejercicios entregados
+
+- [Factorio]()
+- [Código repetido]()
+- [Numeros]()
