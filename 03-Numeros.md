@@ -1,1 +1,1 @@
-# Solución ejercicio **Numeros**
+# Resolución de ejercicio de **numeros**
