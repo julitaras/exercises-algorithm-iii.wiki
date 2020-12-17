@@ -14,4 +14,6 @@ Se resuelve el ejercicio mediante **Test Driven Development(TDD)**, siguiendo lo
 También se quito código repetido y se tuvo en cuenta el utilizar polimorfismo.
 
 ## Bonus track
+Planteamos lo pedido en esta parte del ejercicio, pero nos faltó implementar el tema de las indentaciones en los reportes.
+
 [![We tried](https://user-images.githubusercontent.com/30576222/102450220-af546780-4014-11eb-9e5a-36542d37f282.jpg)](https://www.youtube.com/watch?v=pf2At_pNPHU)
