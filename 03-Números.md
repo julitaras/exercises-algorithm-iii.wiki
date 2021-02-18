@@ -1,4 +1,4 @@
-# Resolución de ejercicio de **números**
+# Resolución de ejercicio `Números`
 
 En este ejercicio implementamos las operaciones aritméticas de la suma, resta, multiplicación y división para su correcto funcionamiento entre enteros y fracciones. Para ello, decidimos utilizar el polimorfismo para así lograr deshacernos de los ifs y finalmente, hacer pasar todos los tests de forma exitosa.
 Con respecto al uso del polimorfismo, nos dimos cuenta que sabíamos a qué clase (`Entero` o `Fraccion`) pertenecía `self`, pero no a qué clase pertenecía el número que se le deseaba sumar, restar, multiplicar o dividir. Por lo tanto, creamos métodos en ambas clases para resolver nuestro problema.
