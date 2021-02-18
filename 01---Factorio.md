@@ -1,4 +1,4 @@
-# Resolución
+# Resolución de ejercicio `Factorio`
 
 Se entrega los escenarios 2 y 3 terminados, con sus respectivos test.
 
