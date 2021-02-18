@@ -1,4 +1,4 @@
-# Resolución de ejercicio de código repetido
+# Resolución de ejercicio `Código Repetido`
 
 Se quitó código repetido del modelo de `CustomerBook` y de los tests pertenecientes a la clase `CustomerBookTest`.
 
